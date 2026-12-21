@@ -1,0 +1,27 @@
+h1,
+h2 {
+  font-family: Tahoma, Arial, sans-serif;
+  color: #1b4f72;
+}
+
+.schedule-list > li {
+  font-weight: 700;
+  color: #1b4f72;
+}
+
+/* Các trận (mục cấp 2 của lịch): kế thừa/áp dụng riêng cho danh sách con trong lịch */
+.schedule-list > li > ul > li {
+  font-weight: 400;
+  color: #3d3d3d;
+}
+
+section > ul > li {
+  color: #1b4f72;
+  font-weight: 700;
+}
+
+
+section > ul > li > ul > li {
+  color: #3d3d3d;
+  font-weight: 400;
+}
